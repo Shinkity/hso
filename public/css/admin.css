@@ -1,0 +1,16 @@
+/* Styles for the admin page only. */
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 Arial, sans-serif; background: #eef1f4; color: #14243d; }
+[hidden] { display: none !important; }
+header { display: flex; align-items: center; gap: 12px; padding: 10px 5%; background: #14243d; color: #fff; border-bottom: 4px solid #d90f14; }
+header img { height: 44px; background: #fff; border-radius: 8px; }
+header b { flex: 1; font-size: 20px; }
+header a { color: #fff; }
+main { max-width: 900px; margin: auto; padding: 20px; }
+.box, .card { background: #fff; border-radius: 10px; padding: 18px; margin-bottom: 14px; box-shadow: 0 2px 8px #14243d1a; }
+#login { max-width: 360px; margin: 60px auto; }
+input, select { width: 100%; padding: 11px; margin-bottom: 10px; border: 1px solid #9aa6b5; border-radius: 6px; font: inherit; }
+button { padding: 10px 16px; margin: 0 6px 6px 0; border: 0; border-radius: 6px; background: #0a3fae; color: #fff; font: inherit; cursor: pointer; }
+button.off { background: #fff; color: #14243d; }
+button.danger { background: #d90f14; }
+.card p { margin: 0 0 8px; white-space: pre-wrap; overflow-wrap: anywhere; }

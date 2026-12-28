@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Hadji Soab Olawale</title>
+<link href="css/admin.css" rel="stylesheet">
+<header><img src="img/logo.png" alt=""><b>Admin dashboard</b><a href="/">View website</a></header>
+<form id="login" class="box">
+  <h1>Sign in</h1>
+  <input id="pw" type="password" placeholder="Password" required>
+  <button>Open dashboard</button>
+</form>
+<main id="dash" hidden>
+  <nav id="tabs"></nav>
+  <form id="product" class="box" hidden>
+    <select id="pid"></select>
+    <input id="nm" placeholder="New product name">
+    <input id="ph" type="file" accept="image/jpeg,image/png,image/webp">
+    <button>Save product</button>
+  </form>
+  <div id="list"></div>
+</main>
+<script src="js/admin.js"></script>
+</html>
